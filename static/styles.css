@@ -31,6 +31,7 @@
 html {
 	scroll-behavior: smooth;
 	scrollbar-width: thin;
+	background-color: var(--secondary-color);
 }
 
 body {
@@ -38,6 +39,7 @@ body {
 	box-sizing: border-box;
 	color: var(--primary-color);
 	background: linear-gradient(to right, var(--secondary-color), var(--secondary-gradient-color));
+	overscroll-behavior: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -1,98 +1,259 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="is-loading">
 
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Nikita Berger | Designer and Developer Portfolio</title>
-	<link rel="icon" href="media/profile-picture.webp">
+	<title>Nikita Berger | AI Developer & Mathematics Portfolio</title>
+	<link rel="icon" type="image/png" href="media/profile-picture.png">
 	<meta name="description"
-		content="Explore Nikita Berger's portfolio as a designer and developer from Austria. Passionate about AI, mathematics, and programming, discover innovative side projects that challenge boundaries and advance technology.">
+		content="Nikita Berger is a developer and designer from Austria focused on artificial intelligence, mathematics, and programming. Explore Lille 130M, AI projects, awards, and his Diplomarbeit on AI performance and efficiency.">
 	<meta name="google-site-verification" content="tcFMsrHfb1DfkNKlIoHM9qpqEPRq4SpNs8QlQOh7l1I" />
+	<meta name="author" content="Nikita Berger">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#1c1c1c">
+	<script>
+		if ('scrollRestoration' in history) {
+			history.scrollRestoration = 'manual';
+		}
+	</script>
+	<style>
+		html.is-loading,
+		html.is-loading body {
+			background: #050505;
+			overflow: hidden;
+		}
+
+		.site-loader {
+			position: fixed;
+			inset: 0;
+			z-index: 2147483647;
+			background: #050505;
+			opacity: 1;
+			pointer-events: all;
+			transition: opacity 0.42s ease;
+		}
+
+		html.is-loaded .site-loader {
+			opacity: 0;
+			pointer-events: none;
+		}
+
+		@media (prefers-reduced-motion: reduce) {
+			.site-loader {
+				transition: none;
+			}
+		}
+	</style>
+	<noscript>
+		<style>
+			.site-loader {
+				display: none;
+			}
+
+			html.is-loading,
+			html.is-loading body {
+				overflow: auto;
+			}
+		</style>
+	</noscript>
+	<link rel="canonical" href="https://nikity.is-a.dev/">
+	<meta property="og:type" content="profile">
+	<meta property="og:site_name" content="Nikita Berger">
+	<meta property="og:title" content="Nikita Berger | AI Developer & Mathematics Portfolio">
+	<meta property="og:description"
+		content="Developer and designer from Austria focused on AI, mathematics, programming, Lille 130M, awards, and a Diplomarbeit on AI performance and efficiency.">
+	<meta property="og:url" content="https://nikity.is-a.dev/">
+	<meta property="og:image" content="https://nikity.is-a.dev/media/og-nikita-berger.webp">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="Nikita Berger, AI, Mathematics and Development">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Nikita Berger | AI Developer & Mathematics Portfolio">
+	<meta name="twitter:description"
+		content="Developer and designer from Austria focused on AI, mathematics, programming, Lille 130M, awards, and a Diplomarbeit on AI performance and efficiency.">
+	<meta name="twitter:image" content="https://nikity.is-a.dev/media/og-nikita-berger.webp">
 	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link rel="preload"
-		href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
-		as="style" onload="this.onload=null;this.rel='stylesheet'">
+	<link rel="preload" as="style"
+		href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Overpass:wght@200;300;400;500;600;700;800&display=swap">
+	<link rel="stylesheet" media="print"
+		href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Overpass:wght@200;300;400;500;600;700;800&display=swap"
+		onload="this.media='all'">
 	<noscript>
 		<link rel="stylesheet"
-			href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap">
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Overpass:wght@200;300;400;500;600;700;800&display=swap">
 	</noscript>
-	<link rel="preload" as="image" href="media/background.webp" fetchpriority="high">
-	<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.min.js"
-		integrity="sha256-Lye89HGy1p3XhJT24hcvsoRw64Q4IOL5a7hdOflhjTA=" crossorigin="anonymous" defer></script>
-	<script src="https://unpkg.com/lenis@1.3.8/dist/lenis.min.js"
-		integrity="sha256-04G6inMRl5QDGj8FI92vJ22XZ0qHTcauVOut8vg8NLs=" crossorigin="anonymous" defer></script>
-	<script type="module" src="static/script.js"></script>
+	<link rel="preload" as="image" href="media/nikita-berger-outside-work-1200.webp"
+		imagesrcset="media/nikita-berger-outside-work-720.webp 720w, media/nikita-berger-outside-work-1200.webp 1200w, media/nikita-berger-outside-work.webp 2400w"
+		imagesizes="(max-width: 700px) calc(100vw - 36px), calc(100vw - 236px)" fetchpriority="high">
+	<script src="static/vendor/gsap.min.js" defer></script>
+	<script src="static/hero-reveal.js" defer></script>
+	<script src="static/scroll-typography.js" defer></script>
+	<script src="static/micro-interactions.js" defer></script>
+	<script src="static/script.js" defer></script>
 	<script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Nikita Berger",
-      "jobTitle": "Designer and Developer",
-      "email": "mailto:bergernikita1807@gmail.com",
-      "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "HAK Steyr"
+      "@type": "ProfilePage",
+      "url": "https://nikity.is-a.dev/",
+      "name": "Nikita Berger | AI Developer & Mathematics Portfolio",
+      "description": "Portfolio of Nikita Berger, a developer and designer from Austria focused on artificial intelligence, mathematics, programming, Lille 130M, awards, and a Diplomarbeit on AI performance and efficiency.",
+      "image": "https://nikity.is-a.dev/media/og-nikita-berger.webp",
+      "dateModified": "2026-07-08",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://nikity.is-a.dev/#website",
+        "url": "https://nikity.is-a.dev/",
+        "name": "Nikita Berger",
+        "inLanguage": "en"
       },
-      "sameAs": [
-      "https://github.com/nikityyy",
-      "https://huggingface.co/Nikity",
-      "https://x.com/itsnikity"
-      ]
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "@id": "https://nikity.is-a.dev/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nikity.is-a.dev/"
+          }
+        ]
+      },
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Nikita Berger",
+        "url": "https://nikity.is-a.dev/",
+        "image": "https://nikity.is-a.dev/media/nikita-berger-portrait.webp",
+        "jobTitle": "Designer and Developer",
+        "email": "mailto:bergernikita1807@gmail.com",
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "HAK Steyr"
+        },
+        "knowsAbout": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Mathematics",
+          "Programming",
+          "Small Language Models",
+          "Web Development"
+        ],
+        "award": [
+          "InnoCamp36 Team Fronius 2nd Place",
+          "FH OÖ Diplomarbeitswettbewerb 2026 Finalist",
+          "JKU Aufgaben des Monats Mathematics Finalist",
+          "Cloudflight Coding Contest Best Steyr Participant"
+        ],
+        "subjectOf": [
+          {
+            "@type": "Article",
+            "name": "HAK-Schüler:innen überzeugen mit kreativen Ideen",
+            "url": "https://www.hak-steyr.at/services/news/news-single/hak-schuelerinnen-ueberzeugen-mit-kreativen-ideen"
+          },
+          {
+            "@type": "Article",
+            "name": "HAK-Schüler:innen überzeugen mit kreativen Ideen",
+            "url": "https://www.meinbezirk.at/steyr-steyr-land/c-regionauten-community/hak-schuelerinnen-ueberzeugen-mit-kreativen-ideen_a7833827"
+          },
+          {
+            "@type": "WebPage",
+            "name": "FH OÖ Diplomarbeitswettbewerb",
+            "url": "https://fh-ooe.at/studienangebot/controlling-rechnungswesen-und-finanzmanagement-bachelor/diplomarbeitswettbewerb"
+          },
+          {
+            "@type": "Article",
+            "name": "HAK-Schüler Nikita ist Steyrs bester Nachwuchsprogrammierer",
+            "url": "https://nikity.is-a.dev/blog/blog-1.html"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/nikityyy",
+          "https://huggingface.co/Nikity",
+          "https://x.com/itsnikity",
+          "https://www.instagram.com/itsnikity/"
+        ]
+      }
     }
     </script>
-	<link rel="stylesheet" href="static/styles.css" />
+	<link rel="stylesheet" href="static/styles.css" media="print" onload="this.media='all'" />
+	<noscript><link rel="stylesheet" href="static/styles.css" /></noscript>
+	<style>
+		:root {
+			--primary-color: #151515;
+			--secondary-color: #fbfaf7;
+			--primary-accent-color: #c8a24a;
+			--font-family-sans-serif: 'Overpass', sans-serif;
+			--font-family-serif: 'Fraunces', serif;
+		}
+		* { box-sizing: border-box; margin: 0; padding: 0; }
+		body { font-family: var(--font-family-sans-serif); color: var(--primary-color); background: #050505; overscroll-behavior: none; }
+		main { background: var(--secondary-color); }
+		p { font-weight: 300; }
+		.hero { min-height: 100svh; padding: clamp(18px, 4vw, 54px); overflow-x: clip; position: relative; user-select: none; background: #050505; }
+		.hero-frame { --hero-image-x: clamp(28px, 7vw, 118px); --hero-image-top: clamp(46px, 7svh, 78px); --hero-image-bottom: clamp(46px, 7svh, 78px); position: relative; min-height: calc(100svh - clamp(36px, 8vw, 108px)); border-radius: 8px; overflow: hidden; background: #050505; will-change: transform, opacity; }
+		.hero-media { position: absolute; top: var(--hero-image-top); left: var(--hero-image-x); width: calc(100% - var(--hero-image-x) * 2); height: calc(100% - var(--hero-image-top) - var(--hero-image-bottom)); overflow: hidden; }
+		.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; pointer-events: none; user-select: none; }
+		.hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.60) 0%, rgba(0,0,0,0.25) 15%, transparent 40%), linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.78) 8%, rgba(0,0,0,0.48) 18%, rgba(0,0,0,0.20) 30%, rgba(0,0,0,0.06) 42%, transparent 58%), linear-gradient(to right, rgba(0,0,0,0.08), transparent 20%, transparent 80%, rgba(0,0,0,0.08)); pointer-events: none; z-index: 1; }
+		.hero-topline, .hero-nameplate { position: absolute; z-index: 2; }
+		.hero-topline { top: calc(var(--hero-image-top) + 28px); left: clamp(44px, 9vw, 150px); right: clamp(44px, 9vw, 150px); display: flex; justify-content: space-between; align-items: center; font-family: var(--font-family-sans-serif); text-transform: uppercase; font-size: 0.76rem; letter-spacing: 0.04em; font-weight: 900; color: var(--secondary-color); text-shadow: 0 2px 10px rgba(0,0,0,0.5); }
+		.hero-topline a { color: inherit; text-decoration: none; }
+		.hero-topline span, .hero-topline a { display: inline-block; will-change: transform, opacity; }
+		.hero-kicker { display: none; }
+		.hero-nameplate { left: clamp(42px, 8vw, 132px); right: clamp(42px, 8vw, 132px); bottom: calc(var(--hero-image-bottom) + 22px); text-align: left; overflow: hidden; perspective: 900px; }
+		.hero-name { font-family: var(--font-family-sans-serif); font-size: clamp(4.1rem, 8.7vw, 9.6rem); line-height: 0.92; text-transform: uppercase; font-weight: 900; color: var(--secondary-color); text-shadow: 0 4px 24px rgba(0,0,0,0.32); white-space: nowrap; will-change: transform, opacity; }
+		.nav { position: fixed; bottom: 5px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; background: rgba(251,250,247,0.78); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); padding: 8px; border-radius: 50px; border: 1px solid rgba(200,162,74,0.32); box-shadow: 0 4px 20px rgba(0,0,0,0.1); z-index: 1001; }
+		.nav a { position: relative; z-index: 2; display: block; padding: 8px 22px; text-decoration: none; color: var(--primary-color); font-weight: 800; border-radius: 50px; transition: color 0.4s cubic-bezier(0.4,0,0.2,1); user-select: none; }
+		.nav .nav-indicator { position: absolute; z-index: 1; top: 8px; bottom: 8px; left: 0; width: 87px; transform: translateX(8px); border-radius: 50px; background: var(--primary-accent-color); box-shadow: 0 2px 10px rgba(0,0,0,0.1); transition: transform 0.4s cubic-bezier(0.4,0,0.2,1), width 0.4s cubic-bezier(0.4,0,0.2,1); }
+		@media screen and (max-width: 768px) {
+			.hero { padding: 10px; }
+			.hero-frame { --hero-image-x: 16px; --hero-image-top: 58px; --hero-image-bottom: 88px; min-height: calc(100svh - 20px); }
+			.hero-bg { object-position: 25% 50%; }
+			.hero-topline { top: 76px; left: 28px; right: 28px; font-size: 0.62rem; }
+			.hero-nameplate { left: 28px; right: 28px; bottom: 90px; width: auto; padding: 0; }
+			.hero-name { font-size: clamp(2.45rem, 12vw, 4.8rem); white-space: normal; }
+			.nav { padding: 5px; }
+			.nav a { padding: 6px 9px; font-size: 0.74rem; }
+			.nav .nav-indicator { top: 5px; bottom: 5px; width: 55px; }
+		}
+	</style>
+	<meta name="view-transition" content="same-origin" />
 </head>
 
 <body>
-	<div class="web-title serif">
-		<span>Nikita Berger</span>
-	</div>
+	<div class="site-loader" aria-hidden="true"></div>
 	<main>
 		<section class="container hero" id="home">
-			<img src="media/background.webp" alt="" fetchpriority="high" draggable="false" />
-			<h1 class="serif title animated-text" aria-label="Design">
-				<span style="animation-delay:0s;">D</span>
-				<span style="animation-delay:0.05s;">E</span>
-				<span style="animation-delay:0.10s;">S</span>
-				<span style="animation-delay:0.15s;">I</span>
-				<span style="animation-delay:0.20s;">G</span>
-				<span style="animation-delay:0.25s;">N</span>
-			</h1>
-			<h2 class="sub-title animated-text" aria-label="must be elegant">
-				<span style="animation-delay:0.50s;">m</span>
-				<span style="animation-delay:0.55s;">u</span>
-				<span style="animation-delay:0.60s;">s</span>
-				<span style="animation-delay:0.65s;">t</span>
-				<span style="animation-delay:0.70s;"> </span>
-				<span style="animation-delay:0.75s;">b</span>
-				<span style="animation-delay:0.80s;">e</span>
-				<div class="gradient-text">
-					<span class="accent sub-title-main serif" style="animation-delay:0.85s;">e</span>
-					<span class="accent sub-title-main serif" style="animation-delay:0.90s;">l</span>
-					<span class="accent sub-title-main serif" style="animation-delay:0.95s;">e</span>
-					<span class="accent sub-title-main serif" style="animation-delay:1.00s;">g</span>
-					<span class="accent sub-title-main serif" style="animation-delay:1.05s;">a</span>
-					<span class="accent sub-title-main serif" style="animation-delay:1.10s;">n</span>
-					<span class="accent sub-title-main serif" style="animation-delay:1.15s;">t</span>
+			<div class="hero-frame">
+				<div class="hero-media">
+					<img class="hero-bg" src="media/nikita-berger-outside-work-1200.webp"
+						srcset="media/nikita-berger-outside-work-720.webp 720w, media/nikita-berger-outside-work-1200.webp 1200w, media/nikita-berger-outside-work.webp 2400w"
+						sizes="(max-width: 700px) calc(100vw - 36px), calc(100vw - 236px)" width="1200" height="1600"
+						alt="Nikita Berger overlooking the sea" fetchpriority="high" decoding="async"
+						draggable="false" />
 				</div>
-			</h2>
+				<div class="hero-topline">
+					<span>AI / Mathematics / Development</span>
+					<a href="#contact">Contact</a>
+				</div>
+				<div class="hero-nameplate">
+					<p class="hero-kicker">AI / Mathematics / Development</p>
+					<h1 class="hero-name">Nikita Berger</h1>
+				</div>
+			</div>
 		</section>
-
-		<div class="scroll-indicator">
-			<a href="#about-me" tabindex="0" aria-label="Scroll to About Me section">
-				<span class="arrow" tabindex="-1">&#8595;</span>
-			</a>
-		</div>
 
 		<nav class="nav">
 			<div class="nav-indicator"></div>
-			<a href="#home">Home</a>
+			<a href="#home" class="active">Home</a>
 			<a href="#about-me">About</a>
-			<a href="#lille">Lille</a>
-			<a href="#projects">Projects</a>
+			<a href="#recognition">Awards</a>
+			<a href="#projects">Work</a>
+			<a href="#contact">Contact</a>
 		</nav>
+		<a class="back-to-top" href="#home" aria-label="Back to top"><span class="back-to-top-arrow"
+				aria-hidden="true">&#8593;</span></a>
 
 		<section class="container" id="about-me">
 			<h2 class="title title-sm serif">About Me</h2>
@@ -113,56 +274,165 @@
 							class="accent">running.</span>
 					</p>
 				</div>
-				<img src="media/nikita-berger.webp" decoding="async" fetchpriority="low" loading="lazy"
-					alt="Nikita Berger overlooking Alhambra">
-			</div>
-		</section>
-
-		<section class="container" id="lille">
-			<h2 class="title title-sm serif padding">Small Language Model</h2>
-			<div class="video-container">
-				<video class="video" autoplay muted playsinline preload="none" loading="lazy"
-					aria-label="Lille Logo Header">
-					<source src="media/lille-header.webm" type="video/webm">
-					Your browser does not support the video tag.
-				</video>
-			</div>
-			<div class="text-container padding padding-y-0">
-				<h3 class="text-heading serif">Lille, a Compact and Powerful AI</h3>
-				<p>
-					<a href="https://github.com/Nikityyy/lille" target="_blank" rel="noopener noreferrer"><strong>Lille
-							130M</strong></a> is a 130-million-parameter language model designed as part of a fully
-					open-source deep learning stack, offering strong performance in a compact size.
-				</p>
-				<p>
-					Available in two variants: <em>Lille-130M-Base</em>, pretrained on 4.27 billion tokens from the
-					<a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu" target="_blank"
-						rel="noopener noreferrer"><strong>FineWeb-Edu</strong></a> dataset for general knowledge, and
-					<em>Lille-130M-Instruct</em>, fine-tuned on the
-					<a href="https://huggingface.co/datasets/Nikity/Kyoto-Corpus" target="_blank"
-						rel="noopener noreferrer"><strong>Kyoto-Corpus</strong></a> for instruction-based tasks like
-					chat and command
-					execution.
-				</p>
-				<p>
-					Powered by a modern Transformer architecture with Grouped-Query Attention, RoPE, and RMSNorm, Lille
-					is optimized for efficiency and performance, making it ideal for research and deployment on modest
-					hardware.
-				</p>
-				<p class="created-by serif"><em>Created by Nikita Berger with</em> ❤️</p>
+				<img src="media/nikita-berger-portrait.webp" width="1000" height="1250" decoding="async"
+					fetchpriority="low" loading="lazy" alt="Portrait of Nikita Berger">
 			</div>
 		</section>
 
 		<hr />
 
+		<section class="container recognition" id="recognition">
+			<h2 class="title title-sm serif">Recognition</h2>
+			<div class="recognition-grid padding">
+				<article class="recognition-card">
+				<img src="media/innocamp36-fronius-second-place.webp" width="1400" height="788" loading="lazy"
+						decoding="async"
+						srcset="media/innocamp36-fronius-second-place.webp 1400w"
+						sizes="(max-width: 768px) calc(100vw - 56px), 520px"
+						alt="Nikita Berger with Team Fronius after winning second place at InnoCamp36 FH Steyr">
+					<div>
+						<p class="recognition-kicker">InnoCamp36</p>
+						<h3 class="text-heading serif">2nd Place with Team Fronius</h3>
+						<p>Represented HAK Steyr at FH Steyr's InnoCamp36, working with Team Fronius on a challenge
+							solution that earned second place.</p>
+						<p class="recognition-links">
+							<a href="https://www.hak-steyr.at/services/news/news-single/hak-schuelerinnen-ueberzeugen-mit-kreativen-ideen"
+								target="_blank" rel="noopener noreferrer">HAK Steyr</a>
+							<a href="https://www.meinbezirk.at/steyr-steyr-land/c-regionauten-community/hak-schuelerinnen-ueberzeugen-mit-kreativen-ideen_a7833827"
+								target="_blank" rel="noopener noreferrer">MeinBezirk</a>
+						</p>
+					</div>
+				</article>
+				<article class="recognition-card">
+					<img src="media/fh-ooe-diplomarbeitswettbewerb-finalist.webp" width="1200" height="900"
+						loading="lazy" decoding="async"
+						srcset="media/fh-ooe-diplomarbeitswettbewerb-finalist.webp 1200w"
+						sizes="(max-width: 768px) calc(100vw - 56px), 520px"
+						alt="Nikita Berger and BHAK Steyr team at the FH OÖ Diplomarbeitswettbewerb 2026 finalist ceremony">
+					<div>
+						<p class="recognition-kicker">FH OÖ Diplomarbeitswettbewerb</p>
+						<h3 class="text-heading serif">Finalist, 2026</h3>
+						<p>Reached the final with the BHAK Steyr Diplomarbeit team after presenting work on how AI can
+							improve performance and efficiency.</p>
+						<p class="recognition-links">
+							<a href="https://fh-ooe.at/studienangebot/controlling-rechnungswesen-und-finanzmanagement-bachelor/diplomarbeitswettbewerb"
+								target="_blank" rel="noopener noreferrer">FH OÖ</a>
+							<a href="diplomarbeit/">Diplomarbeit</a>
+						</p>
+					</div>
+				</article>
+				<article class="recognition-card">
+					<img src="media/jku-aufgaben-des-monats-nikita-berger.webp" width="1400" height="933" loading="lazy"
+						decoding="async"
+						srcset="media/jku-aufgaben-des-monats-nikita-berger.webp 1400w"
+						sizes="(max-width: 768px) calc(100vw - 56px), 520px"
+						alt="Nikita Berger holding a JKU Aufgaben des Monats mathematics certificate in May 2026">
+					<div>
+						<p class="recognition-kicker">JKU Aufgaben des Monats</p>
+						<h3 class="text-heading serif">Mathematics Finalist</h3>
+						<p>Selected as a finalist in JKU Linz's mathematics challenge program for consistent,
+							competition-level problem solving.</p>
+						<p class="recognition-links">
+							<a href="https://www.jku.at/schule/mathematik-macht-freude-ooe/aufgaben-des-monats/"
+								target="_blank" rel="noopener noreferrer">JKU Program</a>
+						</p>
+					</div>
+				</article>
+				<article class="recognition-card">
+					<img src="media/blog/blog-1.webp" width="400" height="267" loading="lazy" decoding="async"
+						alt="Cloudflight Coding Contest event photo">
+					<div>
+						<p class="recognition-kicker">Cloudflight Coding Contest</p>
+						<h3 class="text-heading serif">Best Steyr Participant</h3>
+						<p>Finished as the strongest participant from Steyr, placing 38th worldwide among 729
+							competitors
+							in the Cloudflight Coding Contest.</p>
+						<p class="recognition-links">
+							<a href="blog/blog-1.html">Read Article</a>
+							<a href="#projects">View Projects</a>
+							<a href="#contact">Contact</a>
+						</p>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section class="container thesis-feature" id="diplomarbeit">
+			<h2 class="title title-sm serif padding">Diplomarbeit</h2>
+			<div class="thesis-layout padding">
+				<a href="diplomarbeit/" class="thesis-cover" aria-label="Open Diplomarbeit page">
+					<img src="media/diplomarbeit-cover.webp" width="1000" height="1414" loading="lazy" decoding="async"
+						alt="Cover page of the Diplomarbeit by Nikita Berger and team">
+				</a>
+				<div class="text-container margin-0">
+					<h3 class="text-heading serif">Wie Künstliche Intelligenz Leistungsfähigkeit und Effizienz
+						steigert
+					</h3>
+					<p>A 2026 BHAK Steyr thesis on how artificial intelligence can increase performance and efficiency,
+						created with Lara Sophia Harant, Felix Kühhas, Laura Gere, and Sandro Samuel Bramberger.</p>
+					<p>Selected for the FH OÖ Diplomarbeitswettbewerb and presented at Campus Steyr.</p>
+					<p class="recognition-links">
+						<a href="diplomarbeit/">View Summary</a>
+						<a href="/media/diplomarbeit-ki-leistungsfaehigkeit-effizienz-nikita-berger.pdf"
+							target="_blank">Download PDF</a>
+					</p>
+				</div>
+			</div>
+		</section>
+
 		<section id="projects">
+
+			<section class="container" id="lille">
+				<h2 class="title title-sm serif padding">Small Language Model</h2>
+				<div class="video-container">
+					<video class="video" muted playsinline preload="metadata" width="1000" height="563"
+						aria-hidden="true" tabindex="-1">
+						<source src="media/lille-header.webm" type="video/webm">
+					</video>
+				</div>
+				<div class="text-container padding padding-y-0">
+					<h3 class="text-heading serif">Lille, a Compact and Powerful AI</h3>
+					<p>
+						<a href="https://github.com/Nikityyy/lille" target="_blank"
+							rel="noopener noreferrer"><strong>Lille
+								130M</strong></a> is a 130-million-parameter language model designed as part of a fully
+						open-source deep learning stack, offering strong performance in a compact size.
+					</p>
+					<p>
+						Available in two variants: <em>Lille-130M-Base</em>, pretrained on 4.27 billion tokens from the
+						<a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu" target="_blank"
+							rel="noopener noreferrer"><strong>FineWeb-Edu</strong></a> dataset for general knowledge,
+						and
+						<em>Lille-130M-Instruct</em>, fine-tuned on the
+						<a href="https://huggingface.co/datasets/Nikity/Kyoto-Corpus" target="_blank"
+							rel="noopener noreferrer"><strong>Kyoto-Corpus</strong></a> for instruction-based tasks like
+						chat and command
+						execution.
+					</p>
+					<p>
+						Powered by a modern Transformer architecture with Grouped-Query Attention, RoPE, and RMSNorm,
+						Lille
+						is optimized for efficiency and performance, making it ideal for research and deployment on
+						modest
+						hardware.
+					</p>
+					<p class="created-by serif"><em>Created by Nikita Berger with</em> ❤️</p>
+				</div>
+				<figure class="project-proof">
+					<img src="media/lille-130m-evaluation-benchmarks.webp" width="1072" height="1044" loading="lazy"
+						decoding="async" alt="Lille 130M benchmark evaluation table compared with SmolLM2 models">
+					<figcaption>Lille 130M benchmark evaluations by Nikita Berger.</figcaption>
+				</figure>
+			</section>
+
+			<hr />
+
 			<section class="container" id="knowpedia">
 				<h2 class="title title-sm serif padding">Knowledge Is Power</h2>
 				<div class="video-container">
-					<video class="video" autoplay muted loop playsinline preload="none" loading="lazy"
-						aria-label="Knowpedia AI Platform Demo">
+					<video class="video" muted loop playsinline preload="metadata" width="1000" height="563"
+						aria-hidden="true" tabindex="-1">
 						<source src="media/knowpedia.webm" type="video/webm">
-						Your browser does not support the video tag.
 					</video>
 				</div>
 				<div class="text-container padding">
@@ -205,6 +475,7 @@
 					</p>
 					<p class="serif"><em>Chart data is for illustrative purposes only.</em></p>
 					<p class="created-by serif"><em>Created by Nikita Berger with</em> ❤️</p>
+				</div>
 			</section>
 
 			<section class="container" id="sophia">
@@ -234,22 +505,32 @@
 		</section>
 	</main>
 
-	<footer class="dark">
+	<footer class="dark" id="contact">
+		<div>
+			<a href="https://huggingface.co/Nikity" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+			<a href="blog/">Blog</a>
+			<a href="diplomarbeit/">Diplomarbeit</a>
+		</div>
+		<button type="button" class="button-link copy-email" data-email="bergernikita1807@gmail.com"
+			aria-label="Copy email address">
+			<span class="copy-email-icon" aria-hidden="true">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+					stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+					class="copy-email-mail icon icon-tabler icons-tabler-outline icon-tabler-mail">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+					<path d="M3 7l9 6l9 -6" />
+				</svg>
+				<svg class="copy-email-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+					viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+					stroke-linejoin="round">
+					<path d="M5 12.5l4.2 4.2L19 7" />
+				</svg>
+			</span>
+			<span class="copy-email-text">bergernikita1807@gmail.com</span>
+		</button>
 		<div>
 			<a href="https://github.com/Nikityyy" target="_blank" rel="noopener noreferrer">Github</a>
-			<a href="https://huggingface.co/Nikity" target="_blank" rel="noopener noreferrer">Hugging Face</a>
-		</div>
-		<a href="mailto:bergernikita1807@gmail.com" class="button-link">
-			<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-				fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
-				class="icon icon-tabler icons-tabler-outline icon-tabler-mail">
-				<path stroke="none" d="M0 0h24v24H0z" fill="none" />
-				<path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
-				<path d="M3 7l9 6l9 -6" />
-			</svg>
-			<span>Let's connect</span>
-		</a>
-		<div>
 			<a href="https://x.com/itsnikity" target="_blank" rel="noopener noreferrer">X</a>
 			<a href="https://www.instagram.com/itsnikity/" target="_blank" rel="noopener noreferrer">Instagram</a>
 		</div>

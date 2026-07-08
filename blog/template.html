@@ -1,189 +1,360 @@
 <!DOCTYPE html>
-<html lang="de">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikita Berger | TITLE</title>
-    <meta name="description" content="TITLE">
-    <meta name="keywords" content="TITLE">
-    <link rel="icon" type="image/webp" href="../media/profile-picture.webp">
-    <link rel="apple-touch-icon" sizes="180x180" href="media/profile-picture.webp">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="dns-prefetch" href="//fonts.googleapis.com">
-    <link rel="prefetch" href="../media/profile-picture.webp" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,700&display=swap" rel="stylesheet">
-    <style>
-      :root {
-        --bg-color: #ffffff;
-        --heading-color: #000000;
-        --subheading-color: #333333;
-        --text-color: #666666;
-      }
+<html lang="en">
 
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: 'Poppins', sans-serif;
-		hyphens: auto;
-      }
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ARTICLE SEO TITLE | Nikita Berger</title>
+	<meta name="description" content="ARTICLE SEO DESCRIPTION">
+	<meta name="author" content="Nikita Berger">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#1c1c1c">
+	<link rel="canonical" href="https://nikity.is-a.dev/blog/ARTICLE-SLUG.html">
+	<meta property="og:type" content="article">
+	<meta property="og:site_name" content="Nikita Berger">
+	<meta property="og:title" content="ARTICLE SEO TITLE | Nikita Berger">
+	<meta property="og:description" content="ARTICLE SEO DESCRIPTION">
+	<meta property="og:url" content="https://nikity.is-a.dev/blog/ARTICLE-SLUG.html">
+	<meta property="og:image" content="https://nikity.is-a.dev/media/blog/ARTICLE-IMAGE.webp">
+	<meta property="og:image:width" content="400">
+	<meta property="og:image:height" content="267">
+	<meta property="og:image:alt" content="ARTICLE IMAGE ALT">
+	<meta property="article:published_time" content="YYYY-MM-DD">
+	<meta property="article:modified_time" content="YYYY-MM-DD">
+	<meta property="article:author" content="https://nikity.is-a.dev/">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="ARTICLE SEO TITLE | Nikita Berger">
+	<meta name="twitter:description" content="ARTICLE SEO DESCRIPTION">
+	<meta name="twitter:image" content="https://nikity.is-a.dev/media/blog/ARTICLE-IMAGE.webp">
+	<link rel="icon" type="image/png" href="../media/profile-picture.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="../media/profile-picture.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Luckiest+Guy&family=Overpass:wght@200;300;400;500;600;700;800&display=swap">
+	<link rel="stylesheet" href="../static/styles.css">
+	<script src="../static/vendor/gsap.min.js" defer></script>
+	<script src="../static/micro-interactions.js" defer></script>
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@graph": [
+	    {
+	      "@type": "WebSite",
+	      "@id": "https://nikity.is-a.dev/#website",
+	      "url": "https://nikity.is-a.dev/",
+	      "name": "Nikita Berger",
+	      "inLanguage": "en",
+	      "publisher": { "@id": "https://nikity.is-a.dev/#person" }
+	    },
+	    {
+	      "@type": "Person",
+	      "@id": "https://nikity.is-a.dev/#person",
+	      "name": "Nikita Berger",
+	      "url": "https://nikity.is-a.dev/",
+	      "image": "https://nikity.is-a.dev/media/nikita-berger-portrait.webp",
+	      "sameAs": [
+	        "https://github.com/nikityyy",
+	        "https://huggingface.co/Nikity",
+	        "https://x.com/itsnikity",
+	        "https://www.instagram.com/itsnikity/"
+	      ]
+	    },
+	    {
+	      "@type": "Article",
+	      "@id": "https://nikity.is-a.dev/blog/ARTICLE-SLUG.html#article",
+	      "headline": "ARTICLE VISIBLE TITLE",
+	      "alternativeHeadline": "ARTICLE OPTIONAL ALTERNATIVE HEADLINE",
+	      "description": "ARTICLE SEO DESCRIPTION",
+	      "url": "https://nikity.is-a.dev/blog/ARTICLE-SLUG.html",
+	      "image": {
+	        "@type": "ImageObject",
+	        "url": "https://nikity.is-a.dev/media/blog/ARTICLE-IMAGE.webp",
+	        "width": 400,
+	        "height": 267
+	      },
+	      "datePublished": "YYYY-MM-DD",
+	      "dateModified": "YYYY-MM-DD",
+	      "inLanguage": "en",
+	      "author": { "@id": "https://nikity.is-a.dev/#person" },
+	      "publisher": { "@id": "https://nikity.is-a.dev/#person" },
+	      "mainEntityOfPage": "https://nikity.is-a.dev/blog/ARTICLE-SLUG.html"
+	    },
+	    {
+	      "@type": "BreadcrumbList",
+	      "@id": "https://nikity.is-a.dev/blog/ARTICLE-SLUG.html#breadcrumb",
+	      "itemListElement": [
+	        {
+	          "@type": "ListItem",
+	          "position": 1,
+	          "name": "Home",
+	          "item": "https://nikity.is-a.dev/"
+	        },
+	        {
+	          "@type": "ListItem",
+	          "position": 2,
+	          "name": "Blog",
+	          "item": "https://nikity.is-a.dev/blog/"
+	        },
+	        {
+	          "@type": "ListItem",
+	          "position": 3,
+	          "name": "ARTICLE BREADCRUMB TITLE",
+	          "item": "https://nikity.is-a.dev/blog/ARTICLE-SLUG.html"
+	        }
+	      ]
+	    }
+	  ]
+	}
+	</script>
+	<style>
+		body {
+			background: var(--secondary-color);
+			min-height: 100svh;
+			display: flex;
+			flex-direction: column;
+		}
 
-      body {
-        background-color: var(--bg-color);
-        margin: 0;
-        padding: 0 20px;
-        max-width: 800px;
-        margin: 0 auto;
-        line-height: 1.6;
-      }
+		.blog-shell {
+			flex: 1 0 auto;
+			max-width: 980px;
+			width: 100%;
+			margin: 0 auto;
+			padding: 28px 20px 96px;
+		}
 
-      .home-button {
-        position: fixed;
-        top: 20px;
-        left: 20px;
-        padding: 10px 20px;
-        background-color: var(--heading-color);
-        color: var(--bg-color);
-        text-decoration: none;
-        border-radius: 25px;
-        font-weight: bold;
-        transition: transform 0.3s ease;
-      }
+		body>footer {
+			margin-top: auto;
+		}
 
-      .home-button:hover {
-        transform: translateY(-2px);
-      }
+		.blog-nav {
+			display: flex;
+			justify-content: space-between;
+			gap: 18px;
+			margin-bottom: 62px;
+			font-weight: 900;
+			text-transform: uppercase;
+			font-size: 0.82rem;
+			letter-spacing: 0.04em;
+		}
 
-      .blog-header {
-        text-align: center;
-        padding: 60px 0 40px;
-      }
+		.blog-hero {
+			display: grid;
+			grid-template-columns: minmax(280px, 520px) minmax(280px, 400px);
+			grid-template-areas:
+				"title title"
+				"intro image";
+			justify-content: space-between;
+			gap: clamp(12px, 2.4vw, 24px) clamp(36px, 8vw, 96px);
+			align-items: center;
+			margin-bottom: 54px;
+		}
 
-      .blog-title {
-        font-size: 2.5em;
-        color: var(--heading-color);
-        margin-bottom: 20px;
-      }
+		.blog-heading {
+			grid-area: title;
+			min-width: 0;
+		}
 
-      .blog-meta {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 20px;
-        margin-bottom: 30px;
-        color: var(--text-color);
-        flex-wrap: wrap;
-      }
+		.blog-intro {
+			grid-area: intro;
+			min-width: 0;
+			max-width: 520px;
+		}
 
-      .author-info {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-      }
+		.blog-title {
+			max-width: 1120px;
+			font-size: clamp(3rem, 6.4vw, 6.4rem);
+			line-height: 0.95;
+			text-align: left;
+			overflow-wrap: break-word;
+			word-break: normal;
+			hyphens: auto;
+		}
 
-      .author-image {
-        width: 40px;
-        height: 40px;
-        border-radius: 50%;
-        background-color: #f0f0f0;
-      }
+		.blog-subtitle {
+			margin-top: 0;
+			font-size: clamp(1.15rem, 2.4vw, 1.55rem);
+			line-height: 1.45;
+			color: var(--muted-color);
+			font-weight: 400;
+		}
 
-      .meta-divider {
-        width: 4px;
-        height: 4px;
-        background-color: var(--text-color);
-        border-radius: 50%;
-      }
+		.blog-meta {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 10px 16px;
+			margin-top: 22px;
+			color: rgba(21, 21, 21, 0.68);
+			font-weight: 800;
+			text-transform: uppercase;
+			font-size: 0.78rem;
+			letter-spacing: 0.04em;
+		}
 
-      .featured-image {
-        width: 100%;
-        height: 400px;
-        object-fit: cover;
-        border-radius: 10px;
-        margin-bottom: 40px;
-        background-color: #f0f0f0;
-      }
+		.blog-figure {
+			grid-area: image;
+			margin: 0;
+			align-self: start;
+			width: 100%;
+			max-width: 400px;
+			border-radius: 8px;
+			overflow: hidden;
+			background: white;
+			border: 1px solid var(--line-color);
+			box-shadow: 0 18px 44px rgba(26, 22, 15, 0.08);
+		}
 
-      h2 {
-        color: var(--heading-color);
-        margin: 40px 0 20px;
-      }
+		.blog-figure img {
+			display: block;
+			width: 100%;
+			height: auto;
+		}
 
-      .blog-content h2:first-of-type {
-        margin-top: 0;
-      }
+		.blog-content {
+			max-width: 760px;
+			margin: 0 auto;
+			font-size: 1.16rem;
+			line-height: 1.75;
+		}
 
-      p {
-        color: var(--text-color);
-        margin-bottom: 20px;
-      }
+		.blog-content p {
+			margin-bottom: 24px;
+		}
 
-      p:has(a) {
-        text-align: right;
-      }
+		.blog-content h2 {
+			margin: 40px 0 18px;
+			font-size: clamp(2rem, 4vw, 3.2rem);
+			line-height: 1.05;
+		}
 
-      .content-image {
-        width: 100%;
-        height: 300px;
-        object-fit: cover;
-        border-radius: 10px;
-        margin: 20px 0;
-        background-color: #f0f0f0;
-      }
+		.blog-callout,
+		blockquote {
+			border-top: 2px solid var(--primary-accent-color);
+			border-bottom: 1px solid var(--line-color);
+			border-left: 0;
+			padding: 22px 0;
+			margin: 34px 0;
+			color: var(--primary-color);
+			font-weight: 700;
+			font-style: normal;
+		}
 
-      blockquote {
-        border-left: 4px solid var(--heading-color);
-        padding-left: 20px;
-        margin: 20px 0;
-        font-style: italic;
-        color: var(--subheading-color);
-      }
+		.blog-author {
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			margin-top: 42px;
+			color: var(--muted-color);
+			font-weight: 700;
+		}
 
-      @media (max-width: 768px) {
-        .blog-meta {
-          flex-direction: column;
-          gap: 10px;
-        }
+		.blog-author img {
+			width: 44px;
+			height: 44px;
+			border-radius: 50%;
+		}
 
-        .meta-divider {
-          display: none;
-        }
+		@media (max-width: 760px) {
+			.blog-shell {
+				padding: 22px 16px 72px;
+			}
 
-        .featured-image {
-          height: 300px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <a href="../" class="home-button">Home</a>
-    <article class="blog-post">
-      <header class="blog-header">
-        <h1 class="blog-title">Lorem ipsum dolor sit amet</h1>
-        <div class="blog-meta">
-          <div class="author-info">
-            <img class="author-image" src="../media/profile-picture.webp" alt="Author">
-            <span>Von <b>Nikita Berger</b>
-            </span>
-          </div>
-          <div class="meta-divider"></div>
-          <time datetime="2024-11-12">11. November 2024</time>
-          <div class="meta-divider"></div>
-          <span>1 Minute Lesezeit</span>
-        </div>
-      </header>
-      <img class="featured-image" src="https://assets.justinmind.com/wp-content/uploads/2018/11/Lorem-Ipsum-alternatives-768x492.png" alt="ALT TAG">
-      <div class="blog-content">
-        <h2>Lorem ipsum</h2>
-        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
-        <h2>Lorem ipsum</h2>
-        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
-        <blockquote>"Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua."</blockquote>
-        <p>
-          <a href="https://example.com" target="_blank">Der originale Artikel</a>
-        </p>
-      </div>
-    </article>
-  </body>
+			.blog-nav {
+				margin-bottom: 42px;
+			}
+
+			.blog-hero {
+				grid-template-columns: 1fr;
+				grid-template-areas:
+					"title"
+					"image"
+					"intro";
+				margin-bottom: 38px;
+			}
+
+			.blog-title {
+				font-size: clamp(2.8rem, 13vw, 4.8rem);
+				letter-spacing: 0;
+			}
+
+		}
+	</style>
+	<meta name="view-transition" content="same-origin" />
+</head>
+
+<body>
+	<main class="blog-shell">
+		<nav class="blog-nav" aria-label="Blog navigation">
+			<a href="../">Home</a>
+			<a href="./">Blog</a>
+		</nav>
+
+		<article>
+			<header class="blog-hero">
+				<div class="blog-heading">
+					<h1 class="title blog-title serif">ARTICLE VISIBLE TITLE</h1>
+				</div>
+				<div class="blog-intro">
+					<p class="blog-subtitle">ARTICLE INTRO SUMMARY</p>
+					<div class="blog-meta">
+						<span>By Nikita Berger</span>
+						<time datetime="YYYY-MM-DD">Month DD, YYYY</time>
+						<span>Updated Month DD, YYYY</span>
+					</div>
+				</div>
+				<figure class="blog-figure">
+					<img src="../media/blog/ARTICLE-IMAGE.webp" width="400" height="267" loading="eager"
+						decoding="async" alt="ARTICLE IMAGE ALT">
+				</figure>
+			</header>
+
+			<div class="blog-content">
+				<p>ARTICLE BODY PARAGRAPH</p>
+				<p>ARTICLE BODY PARAGRAPH</p>
+				<p class="blog-callout">ARTICLE CALLOUT</p>
+				<p class="recognition-links">
+					<a href="https://example.com" target="_blank" rel="noopener noreferrer">Original Article</a>
+					<a href="../#projects">View Projects</a>
+					<a href="../#contact">Contact</a>
+				</p>
+				<div class="blog-author">
+					<img src="../media/profile-picture.png" width="44" height="44" loading="lazy" decoding="async"
+						alt="Portrait of Nikita Berger">
+					<span>Nikita Berger, developer focused on AI, mathematics, and programming.</span>
+				</div>
+			</div>
+		</article>
+	</main>
+	<footer class="dark" id="contact">
+		<div>
+			<a href="https://huggingface.co/Nikity" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+			<a href="./">Blog</a>
+			<a href="../diplomarbeit/">Diplomarbeit</a>
+		</div>
+		<button type="button" class="button-link copy-email" data-email="bergernikita1807@gmail.com"
+			aria-label="Copy email address">
+			<span class="copy-email-icon" aria-hidden="true">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+					stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+					class="copy-email-mail icon icon-tabler icons-tabler-outline icon-tabler-mail">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+					<path d="M3 7l9 6l9 -6" />
+				</svg>
+				<svg class="copy-email-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+					viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+					stroke-linejoin="round">
+					<path d="M5 12.5l4.2 4.2L19 7" />
+				</svg>
+			</span>
+			<span class="copy-email-text">bergernikita1807@gmail.com</span>
+		</button>
+		<div>
+			<a href="https://github.com/Nikityyy" target="_blank" rel="noopener noreferrer">Github</a>
+			<a href="https://x.com/itsnikity" target="_blank" rel="noopener noreferrer">X</a>
+			<a href="https://www.instagram.com/itsnikity/" target="_blank" rel="noopener noreferrer">Instagram</a>
+		</div>
+	</footer>
+</body>
+
 </html>

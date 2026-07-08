@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>AI, Programming & Mathematics Blog | Nikita Berger</title>
+	<meta name="description"
+		content="Articles and updates from Nikita Berger about programming, artificial intelligence, mathematics, competitions, and portfolio projects.">
+	<meta name="author" content="Nikita Berger">
+	<meta name="robots" content="index, follow">
+	<meta name="theme-color" content="#1c1c1c">
+	<link rel="canonical" href="https://nikity.is-a.dev/blog/">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Nikita Berger">
+	<meta property="og:title" content="AI, Programming & Mathematics Blog | Nikita Berger">
+	<meta property="og:description"
+		content="Articles and updates from Nikita Berger about programming, AI, mathematics, competitions, and projects.">
+	<meta property="og:url" content="https://nikity.is-a.dev/blog/">
+	<meta property="og:image" content="https://nikity.is-a.dev/media/og-nikita-berger.webp">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="AI, Programming & Mathematics Blog | Nikita Berger">
+	<meta name="twitter:description"
+		content="Articles and updates from Nikita Berger about programming, AI, mathematics, competitions, and projects.">
+	<meta name="twitter:image" content="https://nikity.is-a.dev/media/og-nikita-berger.webp">
+	<link rel="icon" type="image/png" href="../media/profile-picture.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Overpass:wght@200;300;400;500;600;700;800&display=swap">
+	<link rel="stylesheet" href="../static/styles.css">
+	<script src="../static/vendor/gsap.min.js" defer></script>
+	<script src="../static/micro-interactions.js" defer></script>
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@graph": [
+	    {
+	      "@type": "WebSite",
+	      "@id": "https://nikity.is-a.dev/#website",
+	      "url": "https://nikity.is-a.dev/",
+	      "name": "Nikita Berger",
+	      "inLanguage": "en"
+	    },
+	    {
+	      "@type": "Blog",
+	      "@id": "https://nikity.is-a.dev/blog/#blog",
+	      "url": "https://nikity.is-a.dev/blog/",
+	      "name": "AI, Programming & Mathematics Blog | Nikita Berger",
+	      "description": "Articles and updates from Nikita Berger about programming, artificial intelligence, mathematics, competitions, and portfolio projects.",
+	      "dateModified": "2026-07-08",
+	      "inLanguage": "en",
+	      "isPartOf": { "@id": "https://nikity.is-a.dev/#website" },
+	      "blogPost": [
+	        { "@id": "https://nikity.is-a.dev/blog/blog-1.html#article" }
+	      ]
+	    },
+	    {
+	      "@type": "BreadcrumbList",
+	      "@id": "https://nikity.is-a.dev/blog/#breadcrumb",
+	      "itemListElement": [
+	        {
+	          "@type": "ListItem",
+	          "position": 1,
+	          "name": "Home",
+	          "item": "https://nikity.is-a.dev/"
+	        },
+	        {
+	          "@type": "ListItem",
+	          "position": 2,
+	          "name": "Blog",
+	          "item": "https://nikity.is-a.dev/blog/"
+	        }
+	      ]
+	    }
+	  ]
+	}
+	</script>
+	<style>
+		body {
+			background: var(--secondary-color);
+			min-height: 100svh;
+			display: flex;
+			flex-direction: column;
+		}
+
+		.blog-index {
+			flex: 1 0 auto;
+			max-width: 980px;
+			width: 100%;
+			margin: 0 auto;
+			padding: 28px 20px 96px;
+		}
+
+		body>footer {
+			margin-top: auto;
+		}
+
+		.blog-index-nav {
+			display: flex;
+			justify-content: space-between;
+			margin-bottom: 66px;
+			font-weight: 900;
+			text-transform: uppercase;
+			font-size: 0.82rem;
+			letter-spacing: 0.04em;
+		}
+
+		.blog-index-title {
+			text-align: left;
+			font-size: clamp(4.2rem, 12vw, 10rem);
+			margin-bottom: 24px;
+		}
+
+		.blog-index-copy {
+			max-width: 700px;
+			color: var(--muted-color);
+			font-size: 1.2rem;
+			line-height: 1.6;
+			margin-bottom: 54px;
+		}
+
+		.post-card {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) minmax(240px, 360px);
+			gap: clamp(28px, 5vw, 56px);
+			align-items: center;
+			border-top: 2px solid var(--primary-accent-color);
+			padding-top: 28px;
+		}
+
+		.post-card img {
+			width: 100%;
+			height: auto;
+			border-radius: 8px;
+			border: 1px solid var(--line-color);
+			box-shadow: 0 18px 44px rgba(26, 22, 15, 0.08);
+		}
+
+		.post-card h2 {
+			font-size: clamp(2.3rem, 5vw, 4.2rem);
+			line-height: 1;
+			margin-bottom: 18px;
+		}
+
+		.post-card p {
+			font-size: 1.08rem;
+			line-height: 1.6;
+			color: var(--muted-color);
+			margin-bottom: 18px;
+		}
+
+		.post-meta {
+			color: rgba(21, 21, 21, 0.62);
+			font-weight: 800;
+			text-transform: uppercase;
+			font-size: 0.78rem;
+			letter-spacing: 0.04em;
+		}
+
+		@media (max-width: 760px) {
+			.blog-index {
+				padding: 22px 16px 74px;
+			}
+
+			.blog-index-nav {
+				margin-bottom: 44px;
+			}
+
+			.blog-index-title {
+				font-size: clamp(3.2rem, 20vw, 5rem);
+				letter-spacing: 0;
+			}
+
+			.post-card {
+				grid-template-columns: 1fr;
+			}
+
+		}
+	</style>
+	<meta name="view-transition" content="same-origin" />
+</head>
+
+<body>
+	<main class="blog-index">
+		<nav class="blog-index-nav" aria-label="Blog index navigation">
+			<a href="../">Home</a>
+			<a href="../#projects">Projects</a>
+		</nav>
+		<h1 class="title blog-index-title serif">Blog</h1>
+		<p class="blog-index-copy">Notes, articles, and competition updates around programming, artificial intelligence,
+			mathematics, and the projects behind this portfolio.</p>
+
+		<article class="post-card">
+			<div>
+				<p class="post-meta"><time datetime="2024-11-11">November 11, 2024</time> / Cloudflight Coding Contest
+				</p>
+				<h2 class="serif">Cloudflight Coding Contest Steyr</h2>
+				<p>Nikita Berger ranked 38th worldwide out of 729 competitors and finished as the strongest participant
+					from Steyr.</p>
+				<p class="recognition-links"><a href="blog-1.html">Read Article</a></p>
+			</div>
+			<img src="../media/blog/blog-1.webp" width="400" height="267" loading="lazy" decoding="async"
+				alt="Nikita Berger at the Cloudflight Coding Contest in Steyr">
+		</article>
+	</main>
+	<footer class="dark" id="contact">
+		<div>
+			<a href="https://huggingface.co/Nikity" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+			<a href="./">Blog</a>
+			<a href="../diplomarbeit/">Diplomarbeit</a>
+		</div>
+		<button type="button" class="button-link copy-email" data-email="bergernikita1807@gmail.com"
+			aria-label="Copy email address">
+			<span class="copy-email-icon" aria-hidden="true">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+					stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+					class="copy-email-mail icon icon-tabler icons-tabler-outline icon-tabler-mail">
+					<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+					<path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+					<path d="M3 7l9 6l9 -6" />
+				</svg>
+				<svg class="copy-email-check" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+					viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+					stroke-linejoin="round">
+					<path d="M5 12.5l4.2 4.2L19 7" />
+				</svg>
+			</span>
+			<span class="copy-email-text">bergernikita1807@gmail.com</span>
+		</button>
+		<div>
+			<a href="https://github.com/Nikityyy" target="_blank" rel="noopener noreferrer">Github</a>
+			<a href="https://x.com/itsnikity" target="_blank" rel="noopener noreferrer">X</a>
+			<a href="https://www.instagram.com/itsnikity/" target="_blank" rel="noopener noreferrer">Instagram</a>
+		</div>
+	</footer>
+</body>
+
+</html>

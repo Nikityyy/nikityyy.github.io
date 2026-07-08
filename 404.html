@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Page Not Found | Nikita Berger</title>
+	<meta name="description"
+		content="The page could not be found. Return to Nikita Berger's portfolio, projects, blog, or Diplomarbeit.">
+	<meta name="robots" content="noindex, follow">
+	<meta name="theme-color" content="#1c1c1c">
+	<link rel="icon" type="image/png" href="media/profile-picture.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet"
+		href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Overpass:wght@200;300;400;500;600;700;800&display=swap">
+	<link rel="stylesheet" href="static/styles.css">
+	<style>
+		body {
+			min-height: 100svh;
+			display: grid;
+			place-items: center;
+			background: var(--primary-color);
+			color: var(--secondary-color);
+			padding: 24px;
+		}
+
+		.not-found {
+			max-width: 860px;
+			background-color: var(--primary-color);
+		}
+
+		.not-found h1 {
+			color: var(--secondary-color);
+			text-align: left;
+			font-size: clamp(4rem, 16vw, 10rem);
+		}
+
+		.not-found p {
+			max-width: 620px;
+			margin: 22px 0 28px;
+			color: rgba(251, 250, 247, 0.72);
+			font-size: 1.18rem;
+			line-height: 1.6;
+		}
+
+		.not-found .recognition-links a {
+			color: var(--primary-accent-color);
+		}
+
+		@media (max-width: 640px) {
+			.not-found h1 {
+				font-size: clamp(3.2rem, 22vw, 5.4rem);
+				letter-spacing: 0;
+			}
+		}
+	</style>
+	<meta name="view-transition" content="same-origin" />
+</head>
+
+<body>
+	<main class="not-found">
+		<h1 class="title serif">404</h1>
+		<p>This page is not available. The main portfolio, project sections, blog, and Diplomarbeit page are still here.
+		</p>
+		<p class="recognition-links">
+			<a href="/">Home</a>
+			<a href="/#projects">Projects</a>
+			<a href="/blog/">Blog</a>
+			<a href="/diplomarbeit/">Diplomarbeit</a>
+		</p>
+	</main>
+</body>
+
+</html>

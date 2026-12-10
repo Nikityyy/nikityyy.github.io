@@ -55,36 +55,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nikitaberger.com/FirmenABC/</loc>
-    <lastmod>2024-08-04T00:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://nikitaberger.com/Musify/</loc>
-    <lastmod>2024-05-04T00:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://nikitaberger.com/WhatsBreak/</loc>
-    <lastmod>2025-04-12T00:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://nikitaberger.com/WhatsBreak/app</loc>
-    <lastmod>2025-02-06T00:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://nikitaberger.com/Conomy/</loc>
-    <lastmod>2025-04-15T00:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://nikitaberger.com/blog/</loc>
     <lastmod>2026-07-08T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
